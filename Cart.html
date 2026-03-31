@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart - Red Stream</title>
+  <link rel="stylesheet" href="CSS/Home.css">
+  <link rel="stylesheet" href="CSS/footer.css">
+  <link rel="stylesheet" href="CSS/Cart.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="cart-header">
+    <div class="logo">
+      <a href="Home.html">
+        <img src="image/logo.png" alt="Red Stream Logo">
+      </a>
+    </div>
+  </header>
+
+  <!-- MAIN: cart content -->
+  <main class="container">
+    <!-- Link back to shop -->
+    <a class="back-link" href="./Store.html">&lt; Back to store</a>
+    <hr class="divider">
+
+    <section class="cart-layout">
+      <!-- Left Column: list of games in the cart -->
+      <div class="cart-list">
+        <h1>My cart</h1>
+        <p class="cart-note">You have 3 item in your cart</p>
+
+        <!-- Cart row 1 -->
+        <article class="cart-item">
+          <img class="thumb" src="./image/game/Game4.jpg" alt="Florest Hunter">
+          <div class="item-info">
+            <h2>Florest Hunter</h2>
+            <p>Adventure</p>
+          </div>
+          <p class="item-price">RM29.90</p>
+          <button class="trash-btn" aria-label="Remove Florest Hunter">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 6h18"></path>
+              <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+            </svg>
+          </button>
+        </article>
+
+        <!-- Cart row 2 -->
+        <article class="cart-item">
+          <img class="thumb" src="./image/game/Game8.avif" alt="Go Ape Ship">
+          <div class="item-info">
+            <h2>Go Ape Ship</h2>
+            <p>Fun, Adventure</p>
+          </div>
+          <p class="item-price">RM19.90</p>
+          <button class="trash-btn" aria-label="Remove Go Ape Ship">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 6h18"></path>
+              <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+            </svg>
+          </button>
+        </article>
+
+        <!-- Cart row 3 -->
+        <article class="cart-item">
+          <img class="thumb" src="./image/game/Game2.jpg" alt="Silent Hills">
+          <div class="item-info">
+            <h2>Silent Hills</h2>
+            <p>Thrill, Horor</p>
+          </div>
+          <p class="item-price">RM59.90</p>
+          <button class="trash-btn" aria-label="Remove Silent Hills">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 6h18"></path>
+              <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+            </svg>
+          </button>
+        </article>
+      </div>
+
+      <!-- Right Column: checkout card -->
+      <aside class="payment-card">
+        <h2>Card Details</h2>
+
+        <p class="label">Card type</p>
+        <div class="card-types">
+          <div class="pay-badge">
+            <div class="mc-logo">
+              <div class="mc-red"></div>
+              <div class="mc-yellow"></div>
+            </div>
+          </div>
+          <div class="pay-badge">
+            <span class="visa-logo">VISA</span>
+          </div>
+          <div class="pay-badge">
+            <span class="rupay-logo">RuPay<span class="rupay-arrow"></span></span>
+          </div>
+          <a href="#" class="see-all">See all</a>
+        </div>
+
+        <!-- Card form  -->
+        <label class="label" for="name">Name on card</label>
+        <input id="name" type="text" placeholder="Name">
+
+        <label class="label" for="number">Card Number</label>
+        <input id="number" type="text" placeholder="1111 2222 3333 4444">
+
+        <div class="double-field">
+          <div>
+            <label class="label" for="expiry">Expiration date</label>
+            <input id="expiry" type="text" placeholder="mm/yy">
+          </div>
+          <div>
+            <label class="label" for="cvv">CVV</label>
+            <input id="cvv" type="text" placeholder="123">
+          </div>
+        </div>
+
+        <!-- Order summary lines -->
+        <div class="totals">
+          <p><span>Subtotal</span> <span>RM 109.7</span></p>
+          <p><span>Member discount</span> <span>RM 5</span></p>
+          <p class="total-row"><span>Total (Tax incl.)</span> <span>RM 104.7</span></p>
+        </div>
+
+        <!-- Main checkout action -->
+        <button class="checkout-btn">
+          <span>$1,672</span>
+          <span>Checkout</span>
+        </button>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-left">
+      <div>
+        <h3>Games</h3>
+        <p>Fortnite</p>
+        <p>Fall Guys</p>
+        <p>Pubg</p>
+        <p>Free Fire</p>
+      </div>
+  
+      <div>
+        <h3>Company</h3>
+        <p>About</p>
+        <p>News</p>
+        <p>Career</p>
+        <p>UX research</p>
+      </div>
+    </div>
+  
+    <div class="footer-right">
+      <div class="logo">
+        <img src="image/logo.png" alt="logo">
+      </div>
+      <p>📞 +601111786392</p>
+      <p>📧 redstream@gmail.com</p>
+    </div>
+  </footer>
+  
+  <div class="copyright">
+    Copy Rights 2025 All rights Reserved Company's Name.
+  </div>
+</body>
+</html>

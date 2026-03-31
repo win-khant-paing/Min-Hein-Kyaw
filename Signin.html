@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in</title>
+    <link rel="stylesheet" href="CSS/Home.css">
+    <link rel="stylesheet" href="CSS/footer.css">
+    <link rel="stylesheet" href="CSS/Signin.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="Home.html">
+                <img src="./image/logo.png" alt="logo">
+            </a>
+        </div>
+    </header>
+   
+    <main>
+        <div class="signin-card-container">
+            
+            <section class="signin-card" aria-label="Sign in card">
+                <h1>Sign in</h1>
+                <p class="signin-subtitle">Please login to continue to your account.</p>
+
+                <form class="signin-form" action="#" method="post">
+                    <input
+                        class="input"
+                        type="email"
+                        name="email"
+                        placeholder="Email address"
+                        autocomplete="email"
+                        required
+                    />
+
+                    <div class="password-wrap">
+                        <input
+                            class="input password-input"
+                            type="password"
+                            name="password"
+                            placeholder="Password"
+                            autocomplete="current-password"
+                            required
+                        />
+                        <span class="toggle-password">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M2.5 12C4.3 7.5 8.1 4.5 12 4.5C15.9 4.5 19.7 7.5 21.5 12C19.7 16.5 15.9 19.5 12 19.5C8.1 19.5 4.3 16.5 2.5 12Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                                <path d="M12 15.2C13.768 15.2 15.2 13.768 15.2 12C15.2 10.232 13.768 8.8 12 8.8C10.232 8.8 8.8 10.232 8.8 12C8.8 13.768 10.232 15.2 12 15.2Z" stroke="currentColor" stroke-width="1.6"/>
+                            </svg>
+                        </span>
+                    </div>
+
+                    <label class="remember">
+                        <input type="checkbox" name="remember" />
+                        <span>Keep me logged in</span>
+                    </label>
+
+                    <button class="btn-signIn" type="submit">Sign in</button>
+
+                    <div class="divider">
+                        <span class="divider-line"></span>
+                        <span class="divider-text">or</span>
+                        <span class="divider-line"></span>
+                    </div>
+
+                    <a class="btn-google" href="https://myaccount.google.com" aria-label="Sign in with Google">
+                        <svg class="google-g" width="18" height="18" viewBox="0 0 533.5 544.3" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path fill="#EA4335" d="M533.5 278.4c0-18.7-1.9-37.5-5.4-55.7H272.1v105h146.2c-6.3 34-25.5 62.8-54.3 82.1v68.2h87.9c51.4-47.4 81.6-117.3 81.6-199.6z"/>
+                            <path fill="#4285F4" d="M272.1 544.3c73.4 0 134.9-24.2 179.9-65.8l-87.9-68.2c-24.3 16.3-55.3 25.8-92 25.8-70.6 0-130.5-47.7-151.8-111.6H29.5v70.5c44.9 88.5 136.7 149.3 242.6 149.3z"/>
+                            <path fill="#FBBC05" d="M120.3 324.5c-10-29.8-10-62.1 0-91.9V162.1H29.5c-39.3 77.6-39.3 170.9 0 248.5l90.8-86.1z"/>
+                            <path fill="#34A853" d="M272.1 108.6c37.7 0 71.7 12.9 98.3 38.4l73.8-73.8C406.9 24.5 345.4 0.3 272.1 0.3 166.2 0.3 74.4 61.1 29.5 149.6l90.8 70.5c21.3-63.9 81.2-111.5 151.8-111.5z"/>
+                        </svg>
+                        <span>Sign in with Google</span>
+                    </a>
+
+                    <p class="create-account">
+                        Need an account? <a href="#">Create one</a>
+                    </p>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER (same structure as Home page) -->
+    <footer>
+        <div class="footer-left">
+            <div>
+                <h3>Games</h3>
+                <p>Fortnite</p>
+                <p>Fall Guys</p>
+                <p>Pubg</p>
+                <p>Free Fire</p>
+            </div>
+
+            <div>
+                <h3>Company</h3>
+                <p>About</p>
+                <p>News</p>
+                <p>Career</p>
+                <p>UX research</p>
+            </div>
+        </div>
+
+        <div class="footer-right">
+            <div class="logo">
+                <img src="./image/logo.png" alt="logo">
+            </div>
+            <p>📞 +601111786392</p>
+            <p>✉️ redstream@gmail.com</p>
+        </div>
+    </footer>
+
+    <div class="copyright">
+        Copy Rights 2025 All rights Reserved Company's Name.
+    </div>
+</body>
+</html>
